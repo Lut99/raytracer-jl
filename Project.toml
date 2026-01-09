@@ -1,0 +1,11 @@
+name = "Raytracer"
+version = "0.1.0"
+authors = ["Tim Müller <mullertim99@gmail.com>"]
+
+[deps]
+ArgParse = "c7e460c6-2fb9-53a9-8c5b-16f535851c63"
+FileIO = "5789e2e9-d7fb-5bc7-8068-2c6fae9b9549"
+ImageCore = "a09fc81d-aa75-5fe9-8630-4744c3626534"
+ImageIO = "82e4d734-157c-48bb-816b-45c225c6df19"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+ResumableFunctions = "c5292f4c-5179-55e1-98c5-05642aab7184"
